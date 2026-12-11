@@ -2,3 +2,6 @@
 **/.DS_Store
 Thumbs.db
 *.zip
+
+# 交接文件只留本機，不上公開 repo
+HANDOVER.md
